@@ -1,0 +1,1 @@
+this uses the same feedforward PI controller as in the best example, where Ki, Kp coefficients for identity matricies are equal to 0.1, 2 respectfully. Everything else is the same

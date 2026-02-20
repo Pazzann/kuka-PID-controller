@@ -1,0 +1,1 @@
+this uses feedforward PI controller, where Ki, Kp coefficients for identity matricies are equal to 0.1, 10 respectfully. It also has motion limits on joints, and maxVelocity cap equal to 4rad/s.

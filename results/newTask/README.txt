@@ -1,0 +1,1 @@
+This time coefficients are Kp=5, Ki=0. the cube is now at 1.0;0.5 to  1.0;-1.0. had to increase path time for this test since Idk why feedback controller only gave it even more oscillations and you can still see here small oscilations in the end, this is probably because of the singularities but i didn't manage to fix them
